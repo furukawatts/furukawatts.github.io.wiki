@@ -1,6 +1,6 @@
 ## プラグイン
 
-* Japanese Language Pack：日本語パッケージ、
+* Japanese Language Pack：日本語パッケージ
 * VSCode Keymap：VSCodeのキーマップ
 * CodeGlance Pro：ミニマップの表示
 * Resource Bundle Editor：リソース バンドルのエディタ
